@@ -1,8 +1,8 @@
 ﻿<table border="0">
   <tr>
     <td>
-      <!-- VERSION -->v6.07.10<br>
-      <!-- DATE -->12-Jul-2026<br>
+      <!-- VERSION -->v6.12.10<br>
+      <!-- DATE -->10-Dec-2026<br>
       Win & MacOS<br>
       <a href="https://landenlabs.com">Home</a>
     </td>
@@ -39,7 +39,7 @@ that can scan directories and rename files, include case change and numbering.
 
 ### Help Banner:
 <pre>
-llrename  Dennis Lang <!-- VERSION -->v6.07.10<!-- DATE -->12-Jul-2026
+llrename  Dennis Lang <!-- VERSION -->v6.12.10<!-- DATE -->10-Dec-2026
 
 
 Des: Rename file names
@@ -107,6 +107,13 @@ unblock it, extract it, and run `powershell -ExecutionPolicy Bypass -File .\inst
 the script trusts with one UAC prompt. The package puts the `llrename` command on your PATH.
 `uninstall-msix.ps1` removes it again. See [how-to-install.md](how-to-install.md);
 `scripts\build-dist.ps1` builds the signed zip locally.
+
+### Install on macOS
+
+Download `llrename-<version>-macos.pkg` from the [release](https://github.com/landenlabs/llrename/releases)
+and open it; it installs a universal `llrename` in `/usr/local/bin`. A `.zip` with just the binary is
+there too. See the macOS section of [how-to-install.md](how-to-install.md);
+`scripts/build-dist-mac.sh` builds the pkg locally.
 
 ### License
 
