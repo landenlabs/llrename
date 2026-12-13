@@ -1,8 +1,8 @@
 ﻿<table border="0">
   <tr>
     <td>
-      <!-- VERSION -->v6.12.10<br>
-      <!-- DATE -->10-Dec-2026<br>
+      <!-- VERSION -->v6.12.11<br>
+      <!-- DATE -->13-Dec-2026<br>
       Win & MacOS<br>
       <a href="https://landenlabs.com">Home</a>
     </td>
@@ -39,7 +39,7 @@ that can scan directories and rename files, include case change and numbering.
 
 ### Help Banner:
 <pre>
-llrename  Dennis Lang <!-- VERSION -->v6.12.10<!-- DATE -->10-Dec-2026
+llrename  Dennis Lang <!-- VERSION -->v6.12.11<!-- DATE -->13-Dec-2026
 
 
 Des: Rename file names

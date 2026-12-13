@@ -84,7 +84,7 @@ const size_t MAX_PATH = PATH_MAX;
 #endif
 
  
-#define VERSION "v6.12.10"
+#define VERSION "v6.12.11"
  
 
 // Helper types
